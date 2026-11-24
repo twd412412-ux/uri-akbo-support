@@ -1,9 +1,9 @@
 <!doctype html><html lang=ko><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <style>body{font-family:-apple-system,"Apple SD Gothic Neo",sans-serif;max-width:720px;margin:0 auto;padding:32px 20px;line-height:1.7;color:#1d1d1f;background:#fff}h1{color:#295C52}h2{margin-top:28px;font-size:1.15em}a{color:#295C52}@media(prefers-color-scheme:dark){body{background:#111;color:#eee}h1,a{color:#8fd3c0}}</style><title>우리악보 개인정보처리방침</title></head><body><h1>우리악보 개인정보처리방침</h1>
-<p>최종 개정일: 2026년 11월 12일</p>
-<p>우리악보(이하 &quot;앱&quot;)는 개발자 서버로 사용자의 개인정보를 수집하지 않습니다.</p>
+<p>최종 개정일: 2026년 11월 24일</p>
+<p>이 방침은 우리악보에서 개인 악보를 관리할 때와 선택 기능을 이용할 때 정보가 어떻게 처리되는지 설명합니다.</p>
 <h2>1. 수집하는 정보</h2>
-<p>앱은 개발자에게 어떤 개인정보도 전송하거나 수집하지 않습니다. 광고, 분석, 추적 도구를 사용하지 않습니다.</p>
+<p>개인 보관함의 악보·필기·세트리스트는 찬양대 악보 가져오기 요청에 포함되지 않습니다. 광고, 분석, 추적 도구를 사용하지 않습니다.</p>
 <h2>2. 기기에 저장되는 정보</h2>
 <ul>
 <li>사용자가 가져온 악보 파일, 필기, 세트리스트, 녹음, 설정은 사용자의 기기에 저장됩니다.</li>
@@ -28,8 +28,16 @@
 </section>
 <h2>4. 외부 서비스</h2>
 <p>사용자가 앱 안 웹 화면이나 WebDAV 서버를 이용하면, 해당 웹사이트·서버와 직접 통신합니다. 그 서비스의 개인정보 처리는 각 서비스의 방침을 따릅니다.</p>
+<h3 id="choir">4.1 찬양대 악보 가져오기</h3>
+<p>이 기능을 선택하면 앱이 찬양대 서버(Google Firebase)에 개인 연결 코드를 보내 열람 권한을 확인합니다. 악보를 요청할 때는 찬양대 악보의 식별자·종류·버전도 보냅니다. 내 보관함에 있는 악보와 필기, 세트리스트는 이 요청으로 전송되지 않습니다.</p>
+<p>서버의 코드 관리 기록에는 코드를 해시한 식별자, 관리자가 입력한 구분용 메모, 열람 범위, 발급 시각, 설정한 만료 시각, 해지 시각과 최근 사용 시각이 저장됩니다. 관리자는 메모와 최근 사용 시각을 함께 볼 수 있으므로 메모에 이름을 적으면 해당 사람과 연결할 수 있습니다. 최근 사용 시각은 유효한 코드로 접근할 때 최대 5분에 한 번 갱신됩니다. 유효하지 않은 연결 시도를 제한하기 위해 서버는 IP 주소에서 계산한 해시와 시도 제한 정보를 저장합니다.</p>
+<p>코드를 해지하거나 만료시키면 접근이 차단됩니다. 해지나 만료만으로 서버의 코드 관리 기록이 삭제되지는 않습니다. 기록의 확인·삭제 문의는 찬양대 관리자 또는 아래 연락처로 보내실 수 있습니다. 문의할 때 연결 코드 원문을 보내실 필요는 없습니다.</p>
+<section lang="en" aria-labelledby="choir-en"><h3 id="choir-en">4.1 Importing choir scores</h3>
+<p>If you use this feature, OurScore sends your personal access code to the choir service hosted on Google Firebase to check your permissions. A file request also includes the choir score ID, type and version. These requests do not include your personal library files, annotations or setlists.</p>
+<p>The service stores a hashed code identifier, an administrator-entered label, the access scope, issue time, optional expiration time, revocation time and most recent use time. Choir administrators can see the label alongside the most recent use time. A label containing a name can identify the code holder. The service updates the time at most once every five minutes during valid access. To limit invalid attempts, it stores an IP-derived hash and rate-limit information.</p>
+<p>Revocation or expiry ends access and does not itself erase the code record. For questions or deletion requests, contact your choir administrator or the developer at the address below. Please omit the access code itself.</p></section>
 <h2>5. 아동</h2>
-<p>앱은 연령과 관계없이 개인정보를 수집하지 않습니다.</p>
+<p>찬양대 연결 기능을 사용하는 경우 연령에 관계없이 4.1절의 처리 방식이 적용됩니다.</p>
 <h2>6. 문의</h2>
 <p><a href="mailto:twd412412@gmail.com">twd412412@gmail.com</a></p>
 <h2>7. 변경</h2>
